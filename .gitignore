@@ -1,0 +1,44 @@
+# --- private / large (regenerate these yourself, see assets/README.md) ---
+secrets/
+work/
+upload_queue/
+data/
+
+# media & scenes (never commit)
+*.blend
+*.blend1
+*.blend2
+*.hdr
+*.exr
+*.wav
+*.mp3
+*.ogg
+*.mp4
+*.mov
+*.webm
+*.obj
+*.mtl
+*.fbx
+*.glb
+*.gltf
+*.psd
+*.zip
+*.7z
+*.rar
+
+# built binaries
+*.exe
+*.dll
+*.pdb
+*.ico.bak
+*.cs.bak
+
+# python / editors
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
